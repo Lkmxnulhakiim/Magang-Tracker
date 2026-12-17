@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "131581063669",
+    "firebase_url": "https://magang-tracker-01-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "magang-tracker-01",
+    "storage_bucket": "magang-tracker-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131581063669:android:dac67b9d849f861f05f0bc",
+        "android_client_info": {
+          "package_name": "com.example.magang_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo6bT3D5qbdeRQFSMCn1r_jBJFcbLKK4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

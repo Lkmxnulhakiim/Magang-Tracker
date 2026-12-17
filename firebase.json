@@ -1,0 +1,24 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "magang-tracker-01",
+          "appId": "1:131581063669:android:dac67b9d849f861f05f0bc",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "magang-tracker-01",
+          "configurations": {
+            "android": "1:131581063669:android:dac67b9d849f861f05f0bc"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "backend/firestore/firestore.rules"
+  }
+}
